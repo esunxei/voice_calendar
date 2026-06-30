@@ -1,0 +1,12 @@
+.dart_tool/
+.idea/
+.vscode/
+build/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+*.iml
+*.log
+*.lock
+.DS_Store
